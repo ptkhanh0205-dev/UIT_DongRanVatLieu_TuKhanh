@@ -25,3 +25,7 @@ camera định vị vật liệu và kiểm tra sản phẩm sau đóng rắn.
 | BaoCao | Báo cáo tiến độ, báo cáo khóa luận |
 | Code | Mã nguồn camera (khảo sát, hiệu chuẩn, định vị, đo kiểm tra) và điều khiển trục X, Y |
 | TaiLieu | Tài liệu tham khảo, datasheet, bài báo |
+
+## Tiến độ
+
+- [x] Tuần 1: Trao đổi định hướng đề tài máy đóng rắn vật liệu bằng laser
