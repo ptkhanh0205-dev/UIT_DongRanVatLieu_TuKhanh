@@ -6,7 +6,7 @@ camera định vị vật liệu và kiểm tra sản phẩm sau đóng rắn.
 ## Thông tin
 
 - **Sinh viên thực hiện:** Phạm Tuấn Khanh, MSSV: 23520723 – phụ trách camera
-- **Sinh viên thực hiện:** Nguyễn Đình Tú, MSSV: (bổ sung) – phụ trách điều khiển hai trục X, Y
+- **Sinh viên thực hiện:** Nguyễn Đình Tú, MSSV: 23521699 – phụ trách điều khiển hai trục X, Y
 - **Giảng viên hướng dẫn:** Thầy Trần Quang Nguyên
 - **Người hỗ trợ:** Anh Mạnh Bảo
 - **Học kỳ:** 2026-2027
