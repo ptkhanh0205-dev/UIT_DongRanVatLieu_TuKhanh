@@ -1,4 +1,4 @@
-# Khóa luận tốt nghiệp
+# Đồ án tốt nghiệp
 
 Máy đóng rắn vật liệu bằng laser: điều khiển hai trục X, Y chạy theo bản vẽ, đầu laser chiếu xuống đóng rắn vật liệu;
 camera định vị vật liệu và kiểm tra sản phẩm sau đóng rắn.
